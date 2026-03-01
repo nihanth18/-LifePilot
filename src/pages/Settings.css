@@ -1,0 +1,54 @@
+.settings-page {
+    padding-top: var(--space-md);
+}
+
+.settings-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    margin-bottom: var(--space-sm);
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-card);
+}
+
+.settings-card:hover {
+    border-color: var(--border-light);
+}
+
+.settings-card-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    color: white;
+    flex-shrink: 0;
+}
+
+.settings-card-info {
+    flex: 1;
+}
+
+.settings-section-content {
+    padding: var(--space-md);
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--space-md);
+    margin-top: calc(-1 * var(--space-xs));
+}
+
+.settings-fields {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.settings-danger {
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--border-subtle);
+}
